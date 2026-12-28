@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-labelledby="xeries-favicon-title">
+  <title id="xeries-favicon-title">xeries</title>
+  <rect width="32" height="32" fill="#11443d"/>
+  <g fill="none" stroke="#f3f6f5" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6.15 8.9 H12.35 L16 16 L19.65 23.1 H25.85"/>
+    <path d="M6.15 23.1 H12.35 L16 16 L19.65 8.9 H25.85"/>
+  </g>
+</svg>

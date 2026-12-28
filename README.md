@@ -7,7 +7,7 @@ Public front door for [xeries](https://github.com/xeries-labs/xeries), time seri
 - [https://github.com/xeries-labs/xeries](https://github.com/xeries-labs/xeries) is the source.
 - [https://pypi.org/project/xeries/](https://pypi.org/project/xeries/) is the package.
 
-The site is one static page, published by GitHub Actions (`actions/upload-pages-artifact` and `actions/deploy-pages`). Until the apex domain is attached in the repository Pages settings, the same page is served at [https://xeries-labs.github.io/](https://xeries-labs.github.io/).
+The site is one static page, published by GitHub Actions (`actions/upload-pages-artifact` and `actions/deploy-pages`). The page is live at [https://xeries.tech/](https://xeries.tech/). [https://xeries-labs.github.io/](https://xeries-labs.github.io/) redirects there.
 
 This repository has no `CNAME` file. Actions publishing ignores that file. Attach the domain in repository settings after DNS and the GitHub domain check are in place. Do not set the custom domain from this README.
 
