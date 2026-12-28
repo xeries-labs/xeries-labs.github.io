@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xeries — conditional explanations for multi-series forecasts</title>
+  <meta name="description" content="Conditional explanations for multi-series forecasts, where a lag from one series must not be paired with a target from another. For global forecasting models that need an importance number you can defend.">
+  <link rel="canonical" href="https://xeries.tech/">
+  <meta property="og:title" content="xeries — conditional explanations for multi-series forecasts">
+  <meta property="og:description" content="Conditional explanations for multi-series forecasts, where a lag from one series must not be paired with a target from another.">
+  <meta property="og:url" content="https://xeries.tech/">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2311443d'/%3E%3Cpath d='M8 8 L24 24 M24 8 L8 24' stroke='%23f6f1e7' stroke-width='2.4' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "xeries: Time Series eXplainability for Forecasting",
+    "description": "Conditional explanations for multi-series forecasts, where a lag from one series must not be paired with a target from another.",
+    "url": "https://xeries.tech/",
+    "codeRepository": "https://github.com/xeries-labs/xeries",
+    "programmingLanguage": "Python",
+    "license": "https://github.com/xeries-labs/xeries/blob/HEAD/LICENSE",
+    "author": {
+      "@type": "Person",
+      "name": "Mátyás Kuti-Kreszács"
+    },
+    "citation": "https://doi.org/10.5281/zenodo.19482748"
+  }
+  </script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="mark" href="https://xeries.tech/">xeries</a>
+      <nav aria-label="Project">
+        <a href="https://docs.xeries.tech/">Manual</a>
+        <a href="https://github.com/xeries-labs/xeries">Source</a>
+        <a href="https://pypi.org/project/xeries/">PyPI</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="statement">
+      <p class="kicker">Time series explainability for forecasting</p>
+      <h1 id="statement">Conditional explanations for multi-series forecasts, where a lag from one series must not be paired with a target from another.</h1>
+      <p class="audience">For people fitting global forecasting models who need an importance number they can defend.</p>
+      <p class="actions">
+        <a class="primary" href="https://docs.xeries.tech/">Read the manual</a>
+        <a class="secondary" href="https://github.com/xeries-labs/xeries">View the source</a>
+      </p>
+    </section>
+
+    <section aria-labelledby="manual-title">
+      <h2 id="manual-title">In the manual</h2>
+      <ul class="cards">
+        <li>
+          <h3><a href="https://docs.xeries.tech/howto/partitioning/">Partitioners</a></h3>
+          <p>Tree partitions, or a mapping you supply, so a lag stays with the series it belongs to.</p>
+        </li>
+        <li>
+          <h3><a href="https://docs.xeries.tech/howto/conditional-permutation/">Conditional permutation</a></h3>
+          <p>Shuffle a feature only inside its group. Importance is the change in forecast error.</p>
+        </li>
+        <li>
+          <h3><a href="https://docs.xeries.tech/howto/conditional-shap/">Conditional SHAP</a></h3>
+          <p>Attribute a forecast with a background that does not cross from one series into another.</p>
+        </li>
+        <li>
+          <h3><a href="https://docs.xeries.tech/howto/adapters/">sklearn and skforecast</a></h3>
+          <p>The same explainer on scikit-learn estimators and skforecast multi-series forecasters.</p>
+        </li>
+        <li>
+          <h3><a href="https://docs.xeries.tech/howto/hierarchy/">Hierarchical rollup</a></h3>
+          <p>Aggregate series-level importance up to the levels you actually report.</p>
+        </li>
+        <li>
+          <h3><a href="https://docs.xeries.tech/howto/plots/">Plots</a></h3>
+          <p>Bar charts and heatmaps for the importance number you will show.</p>
+        </li>
+      </ul>
+    </section>
+
+    <div class="split">
+      <section aria-labelledby="install-title">
+        <h2 id="install-title">Install</h2>
+        <pre><code>pip install xeries</code></pre>
+        <pre><code>from xeries import ConditionalPermutationImportance
+
+explainer = ConditionalPermutationImportance(
+    model=adapter,
+    metric='mse',
+    strategy='auto',
+    n_repeats=5,
+    random_state=42,
+)
+
+result = explainer.explain(X, y, features=['lag_1', 'lag_2', 'lag_3'])</code></pre>
+        <p class="note"><code>adapter</code>, <code>X</code>, and <code>y</code> come from the fitted multi-series model. The manual starts from this call.</p>
+      </section>
+
+      <section aria-labelledby="cite-title">
+        <h2 id="cite-title">Cite this software</h2>
+        <p class="citation">Kuti-Kreszács, Mátyás. 2026. <cite>xeries: Time Series eXplainability for Forecasting</cite>. Zenodo. <a href="https://doi.org/10.5281/zenodo.19482748">https://doi.org/10.5281/zenodo.19482748</a></p>
+        <pre class="bib"><code>@software{kuti-kreszacs2026xeries,
+  author    = {Kuti-Kreszács, Mátyás},
+  title     = {xeries: Time Series eXplainability for Forecasting},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.19482748},
+  url       = {https://github.com/xeries-labs/xeries}
+}</code></pre>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>xeries is <a href="https://github.com/xeries-labs/xeries/blob/HEAD/LICENSE">MIT licensed</a>.</p>
+      <nav aria-label="Footer">
+        <a href="https://docs.xeries.tech/">docs.xeries.tech</a>
+        <a href="https://github.com/xeries-labs/xeries">github.com/xeries-labs/xeries</a>
+        <a href="https://pypi.org/project/xeries/">pypi.org/project/xeries</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
