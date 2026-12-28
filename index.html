@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>xeries — time series explainability for forecasting</title>
-  <meta name="description" content="xeries is a time series explainability (XAI) library for forecasting. It explains multi-series models with importance, SHAP, hierarchy, and plots. For people fitting global forecasting models who need an explanation they can defend.">
+  <title>xeries — conditional explanations for multi-series forecasts</title>
+  <meta name="description" content="Conditional explanations for multi-series forecasts, where a lag from one series must not be paired with a target from another. For people fitting global forecasting models who need an importance number they can defend.">
   <link rel="canonical" href="https://xeries.tech/">
-  <meta property="og:title" content="xeries — time series explainability for forecasting">
-  <meta property="og:description" content="xeries is a time series explainability (XAI) library for forecasting. It explains multi-series models with importance, SHAP, hierarchy, and plots.">
+  <meta property="og:title" content="xeries — conditional explanations for multi-series forecasts">
+  <meta property="og:description" content="Conditional explanations for multi-series forecasts, where a lag from one series must not be paired with a target from another.">
   <meta property="og:url" content="https://xeries.tech/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://xeries.tech/og.png">
@@ -21,7 +21,7 @@
     "@context": "https://schema.org",
     "@type": "SoftwareSourceCode",
     "name": "xeries: Time Series eXplainability for Forecasting",
-    "description": "Time series explainability (XAI) for forecasting. Importance, SHAP, hierarchy, and plots for multi-series models.",
+    "description": "Conditional explanations for multi-series forecasts, where a lag from one series must not be paired with a target from another.",
     "url": "https://xeries.tech/",
     "codeRepository": "https://github.com/xeries-labs/xeries",
     "programmingLanguage": "Python",
@@ -62,9 +62,9 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="kicker">Time series explainability for forecasting</p>
-          <h1 id="headline">Explain a forecast across many series.</h1>
-          <p class="lede">xeries is a time series explainability library. It attributes a fitted forecasting model with importance, SHAP, hierarchy, and plots. The explainers in this release are conditional, so a lag stays with its own series.</p>
-          <p class="audience">For people fitting global forecasting models who need an explanation they can defend.</p>
+          <h1 id="headline">Conditional explanations for multi-series forecasts.</h1>
+          <p class="lede">Conditional explanations for multi-series forecasts, where a lag from one series must not be paired with a target from another.</p>
+          <p class="audience">For people fitting global forecasting models who need an importance number they can defend.</p>
           <p class="actions">
             <a class="primary" href="https://docs.xeries.tech/">Read the manual</a>
             <a class="secondary" href="https://github.com/xeries-labs/xeries">View the source</a>
@@ -140,7 +140,7 @@
             </svg>
           </span>
           <h3><a href="https://docs.xeries.tech/howto/conditional-permutation/">Conditional permutation</a></h3>
-          <p>Permutation importance for a forecast. This release shuffles a feature only inside its group.</p>
+          <p>Shuffle a feature only inside its group. Importance is the change in forecast error.</p>
         </li>
         <li>
           <span class="icon" aria-hidden="true">
@@ -151,7 +151,7 @@
             </svg>
           </span>
           <h3><a href="https://docs.xeries.tech/howto/conditional-shap/">Conditional SHAP</a></h3>
-          <p>SHAP attributions for a forecast. This release keeps the background inside the series.</p>
+          <p>Attribute a forecast with a background that does not cross from one series into another.</p>
         </li>
         <li>
           <span class="icon" aria-hidden="true">
@@ -184,7 +184,7 @@
             </svg>
           </span>
           <h3><a href="https://docs.xeries.tech/howto/plots/">Plots</a></h3>
-          <p>Bar charts and heatmaps for the explanation you will show.</p>
+          <p>Bar charts and heatmaps for the importance number you will show.</p>
         </li>
       </ul>
     </section>
